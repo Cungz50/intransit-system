@@ -21,3 +21,15 @@ yarn-error.log
 /.nova
 /.vscode
 /.zed
+
+# Database
+/database/*.sqlite
+/database/*.sqlite-journal
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Agents / AI
+/.agents
+/.gemini
